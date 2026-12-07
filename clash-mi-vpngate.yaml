@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-07 07:49 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 93 个节点)
+# 生成时间: 2026-12-07 11:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 98 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,10 +20,10 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2642082 Ping=25ms Speed~288Mbps 会话=42 | SoftEther 官方集群
+  # 219.100.37.196 Japan/Chiyoda City ISP=SoftEther Score=2464437 Ping=9ms Speed~528Mbps 会话=58 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
-    server: 219.100.37.173
+    server: 219.100.37.196
     port: 443
     proto: tcp
     udp: true
@@ -65,10 +65,10 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2531861 Ping=31ms Speed~386Mbps 会话=43 | SoftEther 官方集群
+  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2426542 Ping=10ms Speed~314Mbps 会话=44 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
-    server: 219.100.37.61
+    server: 219.100.37.26
     port: 443
     proto: tcp
     udp: true
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 172.248.176.59 United States/Ontario ISP=Charter Communications Score=1900969 Ping=11ms Speed~84Mbps 会话=0 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "美国-Ontario-Spectrum-TCP1501"
+  # 126.61.33.215 Japan/Minato ISP=SoftBank Corp. Score=895791 Ping=3ms Speed~560Mbps 会话=0 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "日本-Minato-SoftBank-TCP1661"
     type: openvpn
-    server: 172.248.176.59
-    port: 1501
+    server: 126.61.33.215
+    port: 1661
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 116.220.123.35 Japan/Nukui ISP=JCOM Co., Ltd. Score=1477824 Ping=17ms Speed~120Mbps 会话=47 | 按 Score 补位
-  - name: "日本-Nukui-JCOM-TCP995"
+  # 76.91.148.144 United States/Los Angeles ISP=Charter Communications Score=805455 Ping=16ms Speed~0Mbps 会话=17 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "美国-Los Angeles-Spectrum-TCP1810"
     type: openvpn
-    server: 116.220.123.35
-    port: 995
+    server: 76.91.148.144
+    port: 1810
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 125.129.66.184 Korea Republic of/Jungnang-gu ISP=Korea Telecom Score=1422813 Ping=32ms Speed~64Mbps 会话=36 | 按 Score 补位
-  - name: "韩国-Jungnang-gu-KT-TCP1205"
+  # 45.51.20.4 United States/Garden Grove ISP=Charter Communications Score=802198 Ping=11ms Speed~0Mbps 会话=1 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "美国-Garden Grove-Spectrum-TCP1283"
     type: openvpn
-    server: 125.129.66.184
-    port: 1205
+    server: 45.51.20.4
+    port: 1283
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "美国-Ontario-Spectrum-TCP1501"
-      - "日本-Nukui-JCOM-TCP995"
-      - "韩国-Jungnang-gu-KT-TCP1205"
+      - "日本-Minato-SoftBank-TCP1661"
+      - "美国-Los Angeles-Spectrum-TCP1810"
+      - "美国-Garden Grove-Spectrum-TCP1283"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "美国-Ontario-Spectrum-TCP1501"
-      - "日本-Nukui-JCOM-TCP995"
-      - "韩国-Jungnang-gu-KT-TCP1205"
+      - "日本-Minato-SoftBank-TCP1661"
+      - "美国-Los Angeles-Spectrum-TCP1810"
+      - "美国-Garden Grove-Spectrum-TCP1283"
 
 rules:
   - MATCH,PROXY

@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-08 11:50 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 97 个节点)
+# 生成时间: 2026-12-08 15:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 96 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2715633 Ping=9ms Speed~285Mbps 会话=39 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2731807 Ping=9ms Speed~219Mbps 会话=53 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,10 +65,10 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2682751 Ping=8ms Speed~363Mbps 会话=58 | SoftEther 官方集群
+  # 219.100.37.106 Japan/Chiyoda City ISP=SoftEther Score=2216566 Ping=9ms Speed~288Mbps 会话=52 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
-    server: 219.100.37.61
+    server: 219.100.37.106
     port: 443
     proto: tcp
     udp: true
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 211.245.102.129 Korea Republic of/Sejong ISP=SK Broadband Co Ltd Score=1196872 Ping=37ms Speed~89Mbps 会话=59 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "韩国-Sejong-SK-TCP1672"
+  # 59.26.32.47 Korea Republic of/Gyeryong ISP=Korea Telecom Score=905504 Ping=31ms Speed~58Mbps 会话=57 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-Gyeryong-KT-TCP995"
     type: openvpn
-    server: 211.245.102.129
-    port: 1672
+    server: 59.26.32.47
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 1.52.222.42 Viet Nam/Hanoi ISP=FPT Telecom Company Score=1447386 Ping=19ms Speed~85Mbps 会话=6 | 按 Score 补位
-  - name: "越南-Hanoi-Vietnam-TCP1901"
+  # 210.132.160.7 Japan/Chiyoda City ISP=Japan Network Information Center Score=1501941 Ping=18ms Speed~93Mbps 会话=41 | 按 Score 补位
+  - name: "日本-千代田区-So-net-TCP1201"
     type: openvpn
-    server: 1.52.222.42
-    port: 1901
+    server: 210.132.160.7
+    port: 1201
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 1.52.222.42 Viet Nam/Hanoi ISP=FPT Telecom Company Score=1439169 Ping=18ms Speed~65Mbps 会话=0 | 按 Score 补位
-  - name: "越南-Hanoi-Vietnam-TCP1356"
+  # 125.129.66.184 Korea Republic of/Jungnang-gu ISP=Korea Telecom Score=1394316 Ping=42ms Speed~46Mbps 会话=41 | 按 Score 补位
+  - name: "韩国-Jungnang-gu-KT-TCP1205"
     type: openvpn
-    server: 1.52.222.42
-    port: 1356
+    server: 125.129.66.184
+    port: 1205
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Sejong-SK-TCP1672"
-      - "越南-Hanoi-Vietnam-TCP1901"
-      - "越南-Hanoi-Vietnam-TCP1356"
+      - "韩国-Gyeryong-KT-TCP995"
+      - "日本-千代田区-So-net-TCP1201"
+      - "韩国-Jungnang-gu-KT-TCP1205"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Sejong-SK-TCP1672"
-      - "越南-Hanoi-Vietnam-TCP1901"
-      - "越南-Hanoi-Vietnam-TCP1356"
+      - "韩国-Gyeryong-KT-TCP995"
+      - "日本-千代田区-So-net-TCP1201"
+      - "韩国-Jungnang-gu-KT-TCP1205"
 
 rules:
   - MATCH,PROXY

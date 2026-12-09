@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-09 11:57 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 100 个节点)
+# 生成时间: 2026-12-09 15:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 96 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2720254 Ping=9ms Speed~260Mbps 会话=43 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2728341 Ping=9ms Speed~243Mbps 会话=50 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,7 +65,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2565870 Ping=28ms Speed~301Mbps 会话=50 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2670298 Ping=12ms Speed~219Mbps 会话=47 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
     server: 219.100.37.61
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 118.218.6.9 Korea Republic of/Yongin-si ISP=SK Broadband Co Ltd Score=883632 Ping=33ms Speed~90Mbps 会话=40 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "韩国-Yongin-si-SK-TCP1793"
+  # 8.46.90.14 United States/Longmont ISP=Longmont Power & Communications Score=1838837 Ping=7ms Speed~58Mbps 会话=33 | 按 Score 补位
+  - name: "美国-Longmont-Level-TCP1374"
     type: openvpn
-    server: 118.218.6.9
-    port: 1793
+    server: 8.46.90.14
+    port: 1374
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 60.35.135.188 Japan/Jōsō ISP=NTT Communications Corporation Score=1471342 Ping=9ms Speed~224Mbps 会话=38 | 按 Score 补位
-  - name: "日本-Jōsō-NTT-TCP1545"
+  # 115.163.220.163 Japan/Kōnan ISP=Sony Network Communications Inc Score=1500709 Ping=7ms Speed~38Mbps 会话=12 | 按 Score 补位
+  - name: "日本-Kōnan-Sony-TCP1355"
     type: openvpn
-    server: 60.35.135.188
-    port: 1545
+    server: 115.163.220.163
+    port: 1355
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 37.112.182.131 Russian Federation/Barnaul ISP=JSC "ER-Telecom Holding" Score=1342250 Ping=62ms Speed~140Mbps 会话=8 | 按 Score 补位
-  - name: "俄罗斯-Barnaul-JSC-TCP1462"
+  # 210.132.160.7 Japan/Chiyoda City ISP=Japan Network Information Center Score=1484685 Ping=18ms Speed~97Mbps 会话=14 | 按 Score 补位
+  - name: "日本-千代田区-So-net-TCP1201"
     type: openvpn
-    server: 37.112.182.131
-    port: 1462
+    server: 210.132.160.7
+    port: 1201
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Yongin-si-SK-TCP1793"
-      - "日本-Jōsō-NTT-TCP1545"
-      - "俄罗斯-Barnaul-JSC-TCP1462"
+      - "美国-Longmont-Level-TCP1374"
+      - "日本-Kōnan-Sony-TCP1355"
+      - "日本-千代田区-So-net-TCP1201"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Yongin-si-SK-TCP1793"
-      - "日本-Jōsō-NTT-TCP1545"
-      - "俄罗斯-Barnaul-JSC-TCP1462"
+      - "美国-Longmont-Level-TCP1374"
+      - "日本-Kōnan-Sony-TCP1355"
+      - "日本-千代田区-So-net-TCP1201"
 
 rules:
   - MATCH,PROXY

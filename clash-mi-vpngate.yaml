@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-09 15:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 96 个节点)
+# 生成时间: 2026-12-09 20:09 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 97 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,10 +20,10 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2728341 Ping=9ms Speed~243Mbps 会话=50 | SoftEther 官方集群
+  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2430662 Ping=19ms Speed~280Mbps 会话=48 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
-    server: 219.100.37.173
+    server: 219.100.37.26
     port: 443
     proto: tcp
     udp: true
@@ -65,11 +65,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2670298 Ping=12ms Speed~219Mbps 会话=47 | SoftEther 官方集群
-  - name: "日本-千代田区-SoftEther-TCP443-2"
+  # 175.205.161.159 Korea Republic of/Cheongju-si ISP=Korea Telecom Score=862161 Ping=31ms Speed~423Mbps 会话=19 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-Cheongju-si-KT-TCP995"
     type: openvpn
-    server: 219.100.37.61
-    port: 443
+    server: 175.205.161.159
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 8.46.90.14 United States/Longmont ISP=Longmont Power & Communications Score=1838837 Ping=7ms Speed~58Mbps 会话=33 | 按 Score 补位
-  - name: "美国-Longmont-Level-TCP1374"
+  # 1.239.107.78 Korea Republic of/Uijeongbu-si ISP=SK Broadband Co Ltd Score=1363906 Ping=101ms Speed~462Mbps 会话=40 | 按 Score 补位
+  - name: "韩国-Uijeongbu-si-SK-TCP1491"
     type: openvpn
-    server: 8.46.90.14
-    port: 1374
+    server: 1.239.107.78
+    port: 1491
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 115.163.220.163 Japan/Kōnan ISP=Sony Network Communications Inc Score=1500709 Ping=7ms Speed~38Mbps 会话=12 | 按 Score 补位
-  - name: "日本-Kōnan-Sony-TCP1355"
+  # 222.116.131.2 Korea Republic of/Seongnam-si ISP=Korea Telecom Score=1352290 Ping=30ms Speed~80Mbps 会话=48 | 按 Score 补位
+  - name: "韩国-Seongnam-si-KT-TCP995"
     type: openvpn
-    server: 115.163.220.163
-    port: 1355
+    server: 222.116.131.2
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 210.132.160.7 Japan/Chiyoda City ISP=Japan Network Information Center Score=1484685 Ping=18ms Speed~97Mbps 会话=14 | 按 Score 补位
-  - name: "日本-千代田区-So-net-TCP1201"
+  # 49.164.173.80 Korea Republic of/Bucheon-si ISP=LG POWERCOMM Score=1131773 Ping=38ms Speed~89Mbps 会话=20 | 按 Score 补位
+  - name: "韩国-Bucheon-si-LG-TCP995"
     type: openvpn
-    server: 210.132.160.7
-    port: 1201
+    server: 49.164.173.80
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -250,20 +250,20 @@ proxy-groups:
     type: select
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-千代田区-SoftEther-TCP443-2"
-      - "美国-Longmont-Level-TCP1374"
-      - "日本-Kōnan-Sony-TCP1355"
-      - "日本-千代田区-So-net-TCP1201"
+      - "韩国-Cheongju-si-KT-TCP995"
+      - "韩国-Uijeongbu-si-SK-TCP1491"
+      - "韩国-Seongnam-si-KT-TCP995"
+      - "韩国-Bucheon-si-LG-TCP995"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-千代田区-SoftEther-TCP443-2"
-      - "美国-Longmont-Level-TCP1374"
-      - "日本-Kōnan-Sony-TCP1355"
-      - "日本-千代田区-So-net-TCP1201"
+      - "韩国-Cheongju-si-KT-TCP995"
+      - "韩国-Uijeongbu-si-SK-TCP1491"
+      - "韩国-Seongnam-si-KT-TCP995"
+      - "韩国-Bucheon-si-LG-TCP995"
 
 rules:
   - MATCH,PROXY

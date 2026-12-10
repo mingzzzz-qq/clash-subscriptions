@@ -1,5 +1,5 @@
 # VPN Gate 日本节点 · Clash Mi (mihomo) 配置（日本专用，只含 JP 节点）
-# 生成时间: 2026-12-10 18:36 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 50 个日本节点)
+# 生成时间: 2026-12-10 18:40 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 50 个日本节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2721410 Ping=19ms Speed~282Mbps 会话=44 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2720254 Ping=19ms Speed~282Mbps 会话=43 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,7 +65,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2669166 Ping=10ms Speed~238Mbps 会话=46 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2670298 Ping=10ms Speed~238Mbps 会话=47 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
     server: 219.100.37.61

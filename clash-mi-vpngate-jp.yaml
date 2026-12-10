@@ -1,5 +1,5 @@
 # VPN Gate 日本节点 · Clash Mi (mihomo) 配置（日本专用，只含 JP 节点）
-# 生成时间: 2026-12-10 20:39 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 47 个日本节点)
+# 生成时间: 2026-12-10 22:41 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 49 个日本节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2724875 Ping=12ms Speed~231Mbps 会话=47 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2727186 Ping=12ms Speed~231Mbps 会话=49 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,7 +65,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2677090 Ping=19ms Speed~212Mbps 会话=53 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2682751 Ping=19ms Speed~212Mbps 会话=58 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
     server: 219.100.37.61
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 126.36.95.203 Japan/Minato ISP=SoftBank Corp. Score=1256646 Ping=4ms Speed~525Mbps 会话=48 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "日本-Minato-SoftBank-TCP1884"
+  # 218.228.233.73 Japan/Kyoto ISP=OPTAGE Inc. Score=746901 Ping=3ms Speed~496Mbps 会话=21 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "日本-京都-KOpticom-TCP1452"
     type: openvpn
-    server: 126.36.95.203
-    port: 1884
+    server: 218.228.233.73
+    port: 1452
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 133.202.239.16 Japan/Yokohama ISP=BIGLOBE Inc. Score=756063 Ping=8ms Speed~673Mbps 会话=17 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "日本-横滨-BIGLOBE-TCP1258"
+  # 126.131.79.108 Japan/Minato ISP=SoftBank Corp. Score=697439 Ping=26ms Speed~81Mbps 会话=24 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "日本-Minato-SoftBank-TCP1915"
     type: openvpn
-    server: 133.202.239.16
-    port: 1258
+    server: 126.131.79.108
+    port: 1915
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 121.83.69.254 Japan/Sakai ISP=OPTAGE Inc. Score=669528 Ping=4ms Speed~540Mbps 会话=47 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "日本-堺-KOpticom-TCP1346"
+  # 118.156.88.5 Japan/Chiyoda City ISP=Kddi Corporation Score=1354271 Ping=2ms Speed~856Mbps 会话=39 | 按 Score 补位
+  - name: "日本-千代田区-KDDI-TCP1704"
     type: openvpn
-    server: 121.83.69.254
-    port: 1346
+    server: 118.156.88.5
+    port: 1704
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "日本-Minato-SoftBank-TCP1884"
-      - "日本-横滨-BIGLOBE-TCP1258"
-      - "日本-堺-KOpticom-TCP1346"
+      - "日本-京都-KOpticom-TCP1452"
+      - "日本-Minato-SoftBank-TCP1915"
+      - "日本-千代田区-KDDI-TCP1704"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "日本-Minato-SoftBank-TCP1884"
-      - "日本-横滨-BIGLOBE-TCP1258"
-      - "日本-堺-KOpticom-TCP1346"
+      - "日本-京都-KOpticom-TCP1452"
+      - "日本-Minato-SoftBank-TCP1915"
+      - "日本-千代田区-KDDI-TCP1704"
 
 rules:
   - MATCH,PROXY

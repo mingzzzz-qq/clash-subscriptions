@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-10 12:56 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 97 个节点)
+# 生成时间: 2026-12-10 16:35 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 99 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2411091 Ping=12ms Speed~297Mbps 会话=29 | SoftEther 官方集群
+  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2418301 Ping=11ms Speed~291Mbps 会话=36 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.26
@@ -65,55 +65,10 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.120 Japan/Chiyoda City ISP=SoftEther Score=1499102 Ping=26ms Speed~405Mbps 会话=56 | SoftEther 官方集群
-  - name: "日本-千代田区-SoftEther-TCP443-2"
+  # 122.132.29.168 Japan/Kuji Shi ISP=NEC BIGLOBE Ltd. Score=1263726 Ping=19ms Speed~195Mbps 会话=15 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "日本-Kuji Shi-BIGLOBE-TCP1749"
     type: openvpn
-    server: 219.100.37.120
-    port: 443
-    proto: tcp
-    udp: true
-    handshake-timeout: 30
-    username: vpn
-    password: vpn
-    cipher: AES-128-CBC
-    auth: SHA1
-    ca: |
-      -----BEGIN CERTIFICATE-----
-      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
-      -----END CERTIFICATE-----
-
-  # 122.133.21.216 Japan/Ichinoseki ISP=NEC BIGLOBE Ltd. Score=1302378 Ping=19ms Speed~194Mbps 会话=51 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "日本-Ichinoseki-BIGLOBE-TCP1749"
-    type: openvpn
-    server: 122.133.21.216
+    server: 122.132.29.168
     port: 1749
     proto: tcp
     udp: true
@@ -155,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 98.113.157.118 United States/Port Jefferson ISP=Verizon Business Score=732675 Ping=7ms Speed~0Mbps 会话=0 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "美国-Port Jefferson-Verizon-TCP1246"
+  # 121.175.208.193 Korea Republic of/Busan ISP=Korea Telecom Score=1024326 Ping=25ms Speed~97Mbps 会话=22 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-釜山-KT-TCP1324"
     type: openvpn
-    server: 98.113.157.118
-    port: 1246
+    server: 121.175.208.193
+    port: 1324
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +155,56 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 14.14.148.93 Japan/Tama ISP=TTV Score=1520836 Ping=3ms Speed~87Mbps 会话=26 | 按 Score 补位
-  - name: "日本-Tama-KDDI-TCP1822"
+  # 74.105.237.161 United States/Nutley ISP=Verizon Business Score=2199973 Ping=4ms Speed~158Mbps 会话=24 | 按 Score 补位
+  - name: "美国-Nutley-Verizon-TCP1681"
     type: openvpn
-    server: 14.14.148.93
-    port: 1822
+    server: 74.105.237.161
+    port: 1681
+    proto: tcp
+    udp: true
+    handshake-timeout: 30
+    username: vpn
+    password: vpn
+    cipher: AES-128-CBC
+    auth: SHA1
+    ca: |
+      -----BEGIN CERTIFICATE-----
+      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
+      -----END CERTIFICATE-----
+
+  # 211.104.214.78 Korea Republic of/Busan ISP=Korea Telecom Score=1417810 Ping=24ms Speed~230Mbps 会话=54 | 按 Score 补位
+  - name: "韩国-釜山-KT-TCP995"
+    type: openvpn
+    server: 211.104.214.78
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -250,20 +250,20 @@ proxy-groups:
     type: select
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-千代田区-SoftEther-TCP443-2"
-      - "日本-Ichinoseki-BIGLOBE-TCP1749"
-      - "美国-Port Jefferson-Verizon-TCP1246"
-      - "日本-Tama-KDDI-TCP1822"
+      - "日本-Kuji Shi-BIGLOBE-TCP1749"
+      - "韩国-釜山-KT-TCP1324"
+      - "美国-Nutley-Verizon-TCP1681"
+      - "韩国-釜山-KT-TCP995"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-千代田区-SoftEther-TCP443-2"
-      - "日本-Ichinoseki-BIGLOBE-TCP1749"
-      - "美国-Port Jefferson-Verizon-TCP1246"
-      - "日本-Tama-KDDI-TCP1822"
+      - "日本-Kuji Shi-BIGLOBE-TCP1749"
+      - "韩国-釜山-KT-TCP1324"
+      - "美国-Nutley-Verizon-TCP1681"
+      - "韩国-釜山-KT-TCP995"
 
 rules:
   - MATCH,PROXY

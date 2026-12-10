@@ -1,5 +1,5 @@
 # VPN Gate 日本节点 · Clash Mi (mihomo) 配置（日本专用，只含 JP 节点）
-# 生成时间: 2026-12-10 18:40 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 50 个日本节点)
+# 生成时间: 2026-12-10 20:39 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 47 个日本节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2720254 Ping=19ms Speed~282Mbps 会话=43 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2724875 Ping=12ms Speed~231Mbps 会话=47 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,7 +65,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2670298 Ping=10ms Speed~238Mbps 会话=47 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2677090 Ping=19ms Speed~212Mbps 会话=53 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
     server: 219.100.37.61
@@ -110,7 +110,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 126.36.95.203 Japan/Minato ISP=SoftBank Corp. Score=1255367 Ping=4ms Speed~525Mbps 会话=46 | 疑似家宽(推断, 未经 IPPure 验证)
+  # 126.36.95.203 Japan/Minato ISP=SoftBank Corp. Score=1256646 Ping=4ms Speed~525Mbps 会话=48 | 疑似家宽(推断, 未经 IPPure 验证)
   - name: "日本-Minato-SoftBank-TCP1884"
     type: openvpn
     server: 126.36.95.203
@@ -155,7 +155,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 133.202.239.16 Japan/Yokohama ISP=BIGLOBE Inc. Score=760635 Ping=8ms Speed~673Mbps 会话=24 | 疑似家宽(推断, 未经 IPPure 验证)
+  # 133.202.239.16 Japan/Yokohama ISP=BIGLOBE Inc. Score=756063 Ping=8ms Speed~673Mbps 会话=17 | 疑似家宽(推断, 未经 IPPure 验证)
   - name: "日本-横滨-BIGLOBE-TCP1258"
     type: openvpn
     server: 133.202.239.16

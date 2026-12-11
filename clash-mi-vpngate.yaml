@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-11 07:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 93 个节点)
+# 生成时间: 2026-12-11 15:48 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 97 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2676954 Ping=23ms Speed~220Mbps 会话=49 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2720254 Ping=13ms Speed~252Mbps 会话=43 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.173
@@ -65,7 +65,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2662373 Ping=16ms Speed~210Mbps 会话=40 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2671430 Ping=19ms Speed~192Mbps 会话=48 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
     server: 219.100.37.61
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 220.73.241.82 Korea Republic of/Busan ISP=Korea Telecom Score=1380201 Ping=29ms Speed~125Mbps 会话=18 | 按 Score 补位
-  - name: "韩国-釜山-KT-TCP1679"
+  # 211.114.91.134 Korea Republic of/Suwon ISP=Korea Telecom Score=837378 Ping=30ms Speed~155Mbps 会话=24 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-水原-KT-TCP995"
     type: openvpn
-    server: 220.73.241.82
-    port: 1679
+    server: 211.114.91.134
+    port: 995
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 220.92.53.186 Korea Republic of/Gimhae ISP=Korea Telecom Score=1319933 Ping=29ms Speed~90Mbps 会话=52 | 按 Score 补位
-  - name: "韩国-Gimhae-KT-TCP1288"
+  # 115.163.220.163 Japan/Kōnan ISP=Sony Network Communications Inc Score=1500709 Ping=7ms Speed~39Mbps 会话=12 | 按 Score 补位
+  - name: "日本-Kōnan-Sony-TCP1355"
     type: openvpn
-    server: 220.92.53.186
-    port: 1288
+    server: 115.163.220.163
+    port: 1355
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 221.158.213.241 Korea Republic of/Dong-gu ISP=Korea Telecom Score=1199980 Ping=31ms Speed~17Mbps 会话=55 | 按 Score 补位
-  - name: "韩国-Dong-gu-KT-TCP1833"
+  # 60.121.52.130 Japan/Minato-ku ISP=SoftBank Corp. Score=1258045 Ping=4ms Speed~251Mbps 会话=21 | 按 Score 补位
+  - name: "日本-港区-SoftBank-TCP1945"
     type: openvpn
-    server: 221.158.213.241
-    port: 1833
+    server: 60.121.52.130
+    port: 1945
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-釜山-KT-TCP1679"
-      - "韩国-Gimhae-KT-TCP1288"
-      - "韩国-Dong-gu-KT-TCP1833"
+      - "韩国-水原-KT-TCP995"
+      - "日本-Kōnan-Sony-TCP1355"
+      - "日本-港区-SoftBank-TCP1945"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-釜山-KT-TCP1679"
-      - "韩国-Gimhae-KT-TCP1288"
-      - "韩国-Dong-gu-KT-TCP1833"
+      - "韩国-水原-KT-TCP995"
+      - "日本-Kōnan-Sony-TCP1355"
+      - "日本-港区-SoftBank-TCP1945"
 
 rules:
   - MATCH,PROXY

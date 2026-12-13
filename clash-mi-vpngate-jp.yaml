@@ -1,11 +1,11 @@
 # VPN Gate 日本节点 · Clash Mi (mihomo) 配置（日本专用，只含 JP 节点）【v2】
-# 生成时间: 2026-12-11 11:13 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 38 个日本节点)
+# 生成时间: 2026-12-13 16:59 CST | 来源: https://www.vpngate.net/api/iphone/ (当日日本列表, 49 个日本节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入; 本机 mihomo v1.19.30 已实测握手通过)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短, 失效后需重新拉列表生成新配置; 本版已做真实握手测活, 只收握手完成的节点
 # 注意: “疑似家宽”只是按 ISP 名推断, 未经 IPPure 验证, 绝不能当成已确认的住宅 IP 去注册重要账号; 志愿者节点只用于一般浏览
 # 分档: SoftEther锚点 1 个 / 一档干净 0 个 / 二档proxy-only 1 个 / 三档未知 0 个 / 四档机房段(备胎) 0 个
-# 池状态: 累计节点 93 个, 其中累计判活>=1 次 37 个
+# 池状态: 累计节点 128 个, 其中累计判活>=1 次 43 个
 # 导入前请备份 Clash Mi 原有配置; 不要与现有订阅混用
 
 port: 7890
@@ -22,7 +22,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2425512 Ping=8ms Speed~334Mbps 会话=43 | SoftEther锚点·累计判活1次
+  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2415211 Ping=8ms Speed~223Mbps 会话=33 | SoftEther锚点·累计判活3次
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.26
@@ -67,11 +67,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 110.135.220.7 Japan/Kumamoto ISP=JCOM Co., Ltd. Score=746732 Ping=27ms Speed~99Mbps 会话=55 | 二档proxy-only·累计判活1次
-  - name: "日本-熊本-JCOM-TCP1961"
+  # 27.91.189.226 Japan/Kawagishi ISP=Kddi Corporation Score=617949 Ping=3ms Speed~94Mbps 会话=23 | 二档proxy-only·累计判活1次
+  - name: "日本-Kawagishi-KDDI-TCP1758"
     type: openvpn
-    server: 110.135.220.7
-    port: 1961
+    server: 27.91.189.226
+    port: 1758
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -117,14 +117,14 @@ proxy-groups:
     type: select
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-熊本-JCOM-TCP1961"
+      - "日本-Kawagishi-KDDI-TCP1758"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "日本-熊本-JCOM-TCP1961"
+      - "日本-Kawagishi-KDDI-TCP1758"
 
 rules:
   - MATCH,PROXY

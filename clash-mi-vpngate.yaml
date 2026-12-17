@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-15 16:56 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 98 个节点)
+# 生成时间: 2026-12-17 16:56 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 97 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,10 +20,10 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.175 Japan/Chiyoda City ISP=SoftEther Score=2292094 Ping=12ms Speed~257Mbps 会话=57 | SoftEther 官方集群
+  # 219.100.37.173 Japan/Chiyoda City ISP=SoftEther Score=2720254 Ping=16ms Speed~293Mbps 会话=43 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
-    server: 219.100.37.175
+    server: 219.100.37.173
     port: 443
     proto: tcp
     udp: true
@@ -65,10 +65,10 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 219.100.37.90 Japan/Chiyoda City ISP=SoftEther Score=2188300 Ping=20ms Speed~244Mbps 会话=49 | SoftEther 官方集群
+  # 219.100.37.61 Japan/Chiyoda City ISP=SoftEther Score=2576987 Ping=27ms Speed~229Mbps 会话=51 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443-2"
     type: openvpn
-    server: 219.100.37.90
+    server: 219.100.37.61
     port: 443
     proto: tcp
     udp: true
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 222.103.62.241 Korea Republic of/Dalseo-gu ISP=Korea Telecom Score=1046249 Ping=28ms Speed~68Mbps 会话=41 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "韩国-Dalseo-gu-KT-TCP1375"
+  # 50.46.218.102 United States/Lynnwood ISP=Wholesail networks LLC Score=1930774 Ping=4ms Speed~134Mbps 会话=6 | 按 Score 补位
+  - name: "美国-Lynnwood-Ziply-TCP1996"
     type: openvpn
-    server: 222.103.62.241
-    port: 1375
+    server: 50.46.218.102
+    port: 1996
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 42.146.135.190 Japan/Asagayakita ISP=JCOM Co., Ltd. Score=1215915 Ping=111ms Speed~27Mbps 会话=0 | 按 Score 补位
-  - name: "日本-Asagayakita-JCOM-TCP995"
+  # 124.219.214.107 Japan/Moriya ISP=Sony Network Communications Inc. Score=1437105 Ping=6ms Speed~883Mbps 会话=39 | 按 Score 补位
+  - name: "日本-Moriya-Sony-TCP1475"
     type: openvpn
-    server: 42.146.135.190
-    port: 995
+    server: 124.219.214.107
+    port: 1475
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,11 +200,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 210.194.10.105 Japan/Ebina ISP=JCOM Co., Ltd. Score=1162321 Ping=19ms Speed~216Mbps 会话=40 | 按 Score 补位
-  - name: "日本-Ebina-JCOM-TCP1834"
+  # 222.120.134.151 Korea Republic of/Yangju ISP=Korea Telecom Score=1223186 Ping=31ms Speed~79Mbps 会话=58 | 按 Score 补位
+  - name: "韩国-Yangju-KT-TCP1918"
     type: openvpn
-    server: 210.194.10.105
-    port: 1834
+    server: 222.120.134.151
+    port: 1918
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -251,9 +251,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Dalseo-gu-KT-TCP1375"
-      - "日本-Asagayakita-JCOM-TCP995"
-      - "日本-Ebina-JCOM-TCP1834"
+      - "美国-Lynnwood-Ziply-TCP1996"
+      - "日本-Moriya-Sony-TCP1475"
+      - "韩国-Yangju-KT-TCP1918"
   - name: "自动选择"
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -261,9 +261,9 @@ proxy-groups:
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
       - "日本-千代田区-SoftEther-TCP443-2"
-      - "韩国-Dalseo-gu-KT-TCP1375"
-      - "日本-Asagayakita-JCOM-TCP995"
-      - "日本-Ebina-JCOM-TCP1834"
+      - "美国-Lynnwood-Ziply-TCP1996"
+      - "日本-Moriya-Sony-TCP1475"
+      - "韩国-Yangju-KT-TCP1918"
 
 rules:
   - MATCH,PROXY

@@ -1,5 +1,5 @@
 # VPN Gate 节点 · Clash Mi (mihomo) 配置
-# 生成时间: 2026-12-21 16:56 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 98 个节点)
+# 生成时间: 2026-12-23 16:56 CST | 来源: https://www.vpngate.net/api/iphone/ (当日列表, 98 个节点)
 # 要求: Clash Mi 内置 mihomo 内核版本 >= v1.19.25 (OpenVPN 出站于该版本加入)
 # 账号: VPN Gate 公开账号 vpn / vpn (官方公开值, 无需注册)
 # 注意: VPN Gate 节点存活时间很短(实测: 上一批 5 个节点 10 分钟后全部下线), 失效后需重新拉列表生成新配置
@@ -20,7 +20,7 @@ dns:
     - 8.8.8.8
 
 proxies:
-  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2358631 Ping=26ms Speed~251Mbps 会话=55 | SoftEther 官方集群
+  # 219.100.37.26 Japan/Chiyoda City ISP=SoftEther Score=2431692 Ping=15ms Speed~246Mbps 会话=49 | SoftEther 官方集群
   - name: "日本-千代田区-SoftEther-TCP443"
     type: openvpn
     server: 219.100.37.26
@@ -65,10 +65,10 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 61.79.125.85 Korea Republic of/Suwon ISP=Korea Telecom Score=1157726 Ping=31ms Speed~358Mbps 会话=32 | 疑似家宽(推断, 未经 IPPure 验证)
-  - name: "韩国-水原-KT-TCP995"
+  # 211.51.70.253 Korea Republic of/Dongjak-gu ISP=Korea Telecom Score=862331 Ping=27ms Speed~104Mbps 会话=11 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-Dongjak-gu-KT-TCP995"
     type: openvpn
-    server: 61.79.125.85
+    server: 211.51.70.253
     port: 995
     proto: tcp
     udp: true
@@ -110,11 +110,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 104.28.207.60 United States/Yanggok ISP=Cloudflare, Inc. Score=1698882 Ping=43ms Speed~87Mbps 会话=0 | 按 Score 补位
-  - name: "美国-Yanggok-Cloudflare-TCP1232"
+  # 121.175.208.193 Korea Republic of/Busan ISP=Korea Telecom Score=646879 Ping=25ms Speed~91Mbps 会话=30 | 疑似家宽(推断, 未经 IPPure 验证)
+  - name: "韩国-釜山-KT-TCP1324"
     type: openvpn
-    server: 104.28.207.60
-    port: 1232
+    server: 121.175.208.193
+    port: 1324
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -155,11 +155,11 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 118.240.70.11 Japan/Sachigaoka ISP=Sony Network Communications Inc Score=1510898 Ping=3ms Speed~281Mbps 会话=25 | 按 Score 补位
-  - name: "日本-Sachigaoka-Sony-TCP1329"
+  # 122.197.135.133 Japan/Sakai ISP=CANS Score=1538805 Ping=17ms Speed~90Mbps 会话=43 | 按 Score 补位
+  - name: "日本-堺-JCOM-TCP1327"
     type: openvpn
-    server: 118.240.70.11
-    port: 1329
+    server: 122.197.135.133
+    port: 1327
     proto: tcp
     udp: true
     handshake-timeout: 30
@@ -200,7 +200,7 @@ proxies:
       emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
       -----END CERTIFICATE-----
 
-  # 220.77.208.68 Korea Republic of/Uijeongbu-si ISP=Korea Telecom Score=1390892 Ping=30ms Speed~33Mbps 会话=58 | 按 Score 补位
+  # 220.77.208.68 Korea Republic of/Uijeongbu-si ISP=Korea Telecom Score=1351185 Ping=31ms Speed~27Mbps 会话=59 | 按 Score 补位
   - name: "韩国-Uijeongbu-si-KT-TCP1338"
     type: openvpn
     server: 220.77.208.68
@@ -250,9 +250,9 @@ proxy-groups:
     type: select
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "韩国-水原-KT-TCP995"
-      - "美国-Yanggok-Cloudflare-TCP1232"
-      - "日本-Sachigaoka-Sony-TCP1329"
+      - "韩国-Dongjak-gu-KT-TCP995"
+      - "韩国-釜山-KT-TCP1324"
+      - "日本-堺-JCOM-TCP1327"
       - "韩国-Uijeongbu-si-KT-TCP1338"
   - name: "自动选择"
     type: url-test
@@ -260,9 +260,9 @@ proxy-groups:
     interval: 300
     proxies:
       - "日本-千代田区-SoftEther-TCP443"
-      - "韩国-水原-KT-TCP995"
-      - "美国-Yanggok-Cloudflare-TCP1232"
-      - "日本-Sachigaoka-Sony-TCP1329"
+      - "韩国-Dongjak-gu-KT-TCP995"
+      - "韩国-釜山-KT-TCP1324"
+      - "日本-堺-JCOM-TCP1327"
       - "韩国-Uijeongbu-si-KT-TCP1338"
 
 rules:

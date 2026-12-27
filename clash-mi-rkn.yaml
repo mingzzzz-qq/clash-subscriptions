@@ -60,86 +60,73 @@ proxies:
   uuid: cfa392db-7445-4aa6-964f-2a3e20103936
   flow: xtls-rprx-vision
 - name: CA-RESI-009
-  type: vless
-  server: 24.84.0.55
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  servername: alphefedo7865.pages.dev
-  fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: CA-RESI-010
   type: vmess
   server: 66.103.210.150
   port: 13485
   uuid: 10f0133c-39c5-4224-f53d-ec4491114a59
   alterId: 0
   cipher: auto
-- name: CA-RESI-011
+- name: CA-RESI-010
   type: vless
   server: 70.36.60.28
   port: 465
   uuid: ad0a2850-bb1d-4787-bfb7-d4c7edc2be9c
-- name: CA-RESI-012
+- name: CA-RESI-011
   type: vless
   server: 99.199.73.28
   port: 23527
   uuid: e9aa1485-0b34-42de-bbd0-4012f91f77c6
-- name: CA-RESI-013
+- name: CA-RESI-012
   type: vless
   server: 99.199.73.47
   port: 6068
   uuid: de9e93dc-9ce2-4c8f-839c-f6f3a58a10bb
-- name: CA-RESI-014
+- name: CA-RESI-013
   type: vless
   server: 99.199.73.53
   port: 20744
   uuid: 651fda6c-aba1-49f2-b1da-0ccb7de0a81d
-- name: CA-RESI-015
+- name: CA-RESI-014
   type: vless
   server: 99.199.73.53
   port: 18616
   uuid: b8dacd2a-cb02-4451-f430-a519e8fa2f13
-- name: CA-RESI-016
+- name: CA-RESI-015
   type: vless
   server: 99.199.73.53
   port: 6068
   uuid: 4cb12ac3-f4fa-47bc-a009-14b5b7d83510
-- name: CA-RESI-017
+- name: CA-RESI-016
   type: vless
   server: 99.199.73.53
   port: 6464
   uuid: d80f1a54-7a16-42de-c4b4-7ed04a485548
-- name: CA-RESI-018
+- name: CA-RESI-017
   type: vless
   server: 99.199.73.53
   port: 23877
   uuid: 5cf90cec-7303-409e-8772-b1478defb56f
-- name: CA-RESI-019
+- name: CA-RESI-018
   type: vless
   server: 99.199.73.53
   port: 18716
   uuid: 5aa20d0b-5570-4262-d5a8-9216c3eab070
-- name: CA-RESI-020
+- name: CA-RESI-019
   type: vless
   server: 99.199.73.53
   port: 18646
   uuid: 56f318ff-2ab0-4e40-aa45-80991d59d6ef
-- name: CA-RESI-021
+- name: CA-RESI-020
   type: vless
   server: 99.199.73.53
   port: 20920
   uuid: d80aab36-d8da-460b-f826-9929981a57b8
-- name: CA-RESI-022
+- name: CA-RESI-021
   type: vless
   server: 99.199.73.53
   port: 20911
   uuid: 623a1b9d-bf41-4181-9466-d099996dc706
-- name: CL-RESI-023
+- name: CL-RESI-022
   type: vless
   server: 186.67.70.55
   port: 443
@@ -149,19 +136,19 @@ proxies:
   network: ws
   ws-opts:
     path: /?proxyip
-- name: CN-RESI-024
+- name: CN-RESI-023
   type: ss
   server: 103.238.140.162
   port: 10002
   cipher: 2022-blake3-aes-128-gcm
   password: qryl6xVLkWXZlqD7CccpQw==
-- name: CN-RESI-025
+- name: CN-RESI-024
   type: ss
   server: 110.42.99.55
   port: 1020
   cipher: aes-128-gcm
   password: r
-- name: CN-RESI-026
+- name: CN-RESI-025
   type: vless
   server: 110.72.99.106
   port: 49001
@@ -173,7 +160,7 @@ proxies:
     path: tg@juzibaipiao偷节点死吗
     headers:
       Host: toujiediansigema.5112233.xyz
-- name: CN-RESI-027
+- name: CN-RESI-026
   type: vless
   server: 117.187.185.76
   port: 443
@@ -186,7 +173,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: vlee.amclubs.nyc.mn
-- name: CN-RESI-028
+- name: CN-RESI-027
   type: vless
   server: 120.0.0.1
   port: 10808
@@ -198,143 +185,143 @@ proxies:
     path: /?https://t.me/ProxyVPN11🇨🇳=
     headers:
       Host: sni.latonyamadeline.ndjp.net
-- name: CN-RESI-029
+- name: CN-RESI-028
   type: vmess
   server: 120.198.71.214
   port: 34493
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-030
+- name: CN-RESI-029
   type: vmess
   server: 120.198.71.219
   port: 44014
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 0
   cipher: auto
-- name: CN-RESI-031
+- name: CN-RESI-030
   type: vmess
   server: 120.198.71.219
   port: 44614
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-032
+- name: CN-RESI-031
   type: vmess
   server: 120.210.205.82
   port: 50002
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-033
+- name: CN-RESI-032
   type: vless
   server: 120.227.1.43
   port: 12528
   uuid: f0169b08-43fd-4dc3-8195-18f6ad2fe39d
-- name: CN-RESI-034
+- name: CN-RESI-033
   type: vmess
   server: 120.232.153.123
   port: 45402
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-035
+- name: CN-RESI-034
   type: vmess
   server: 120.232.153.27
   port: 58002
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-036
+- name: CN-RESI-035
   type: vmess
   server: 120.232.153.27
   port: 58831
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-037
+- name: CN-RESI-036
   type: vmess
   server: 120.232.153.37
   port: 42055
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-038
+- name: CN-RESI-037
   type: vmess
   server: 120.232.153.40
   port: 31209
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-039
+- name: CN-RESI-038
   type: vmess
   server: 120.232.153.40
   port: 43526
   uuid: 21a9bff2-72de-4e62-93ff-8b159f66d875
   alterId: 64
   cipher: auto
-- name: CN-RESI-040
+- name: CN-RESI-039
   type: vmess
   server: 120.232.153.40
   port: 35601
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-041
+- name: CN-RESI-040
   type: vmess
   server: 120.232.153.63
   port: 40972
   uuid: 770ee730-2450-4e3c-a6c6-3932bd32afbd
   alterId: 64
   cipher: auto
-- name: CN-RESI-042
+- name: CN-RESI-041
   type: vmess
   server: 120.232.153.71
   port: 43526
   uuid: 21a9bff2-72de-4e62-93ff-8b159f66d875
   alterId: 64
   cipher: auto
-- name: CN-RESI-043
+- name: CN-RESI-042
   type: vmess
   server: 120.232.153.71
   port: 45972
   uuid: 770ee730-2450-4e3c-a6c6-3932bd32afbd
   alterId: 64
   cipher: auto
-- name: CN-RESI-044
+- name: CN-RESI-043
   type: vmess
   server: 120.232.153.71
   port: 34565
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-045
+- name: CN-RESI-044
   type: ss
   server: 120.233.45.130
   port: 25451
   cipher: aes-128-gcm
   password: IGzBwsbS1U
-- name: CN-RESI-046
+- name: CN-RESI-045
   type: vmess
   server: 120.234.102.229
   port: 52908
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-047
+- name: CN-RESI-046
   type: vmess
   server: 120.238.122.243
   port: 35601
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-048
+- name: CN-RESI-047
   type: ss
   server: 123.88.148.9
   port: 65045
   cipher: chacha20-ietf-poly1305
   password: 7514d66e-9bd7-4fd6-91a0-0532aec92f9d
-- name: CN-RESI-049
+- name: CN-RESI-048
   type: vmess
   server: 153.101.64.221
   port: 40013
@@ -344,194 +331,194 @@ proxies:
   network: ws
   ws-opts:
     path: /qwe123321ewq
-- name: CN-RESI-050
+- name: CN-RESI-049
   type: vmess
   server: 183.236.48.158
   port: 50052
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-051
+- name: CN-RESI-050
   type: vmess
   server: 183.236.48.158
   port: 59952
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-052
+- name: CN-RESI-051
   type: vmess
   server: 183.236.48.161
   port: 31778
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-053
+- name: CN-RESI-052
   type: vmess
   server: 183.236.48.163
   port: 40002
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-054
+- name: CN-RESI-053
   type: vmess
   server: 183.236.48.163
   port: 58831
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-055
+- name: CN-RESI-054
   type: vmess
   server: 183.236.48.166
   port: 33288
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-056
+- name: CN-RESI-055
   type: vmess
   server: 183.236.51.23
   port: 54104
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-057
+- name: CN-RESI-056
   type: vmess
   server: 183.236.51.23
   port: 51704
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-058
+- name: CN-RESI-057
   type: vmess
   server: 183.236.51.23
   port: 52112
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-059
+- name: CN-RESI-058
   type: vmess
   server: 183.236.51.23
   port: 50037
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-060
+- name: CN-RESI-059
   type: vmess
   server: 183.236.51.23
   port: 48009
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-061
+- name: CN-RESI-060
   type: vmess
   server: 183.236.51.23
   port: 45020
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-062
+- name: CN-RESI-061
   type: vmess
   server: 183.236.51.23
   port: 46602
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-063
+- name: CN-RESI-062
   type: vmess
   server: 183.236.51.23
   port: 56601
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-064
+- name: CN-RESI-063
   type: vmess
   server: 183.236.51.23
   port: 53002
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-065
+- name: CN-RESI-064
   type: vmess
   server: 183.236.51.23
   port: 48109
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-066
+- name: CN-RESI-065
   type: vmess
   server: 183.236.51.38
   port: 49302
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-067
+- name: CN-RESI-066
   type: vmess
   server: 183.236.51.59
   port: 54437
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-068
+- name: CN-RESI-067
   type: vmess
   server: 183.237.20.158
   port: 41242
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-069
+- name: CN-RESI-068
   type: vmess
   server: 183.238.202.173
   port: 39041
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-070
+- name: CN-RESI-069
   type: vmess
   server: 183.238.202.173
   port: 51193
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-071
+- name: CN-RESI-070
   type: vmess
   server: 183.238.90.3
   port: 40890
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-072
+- name: CN-RESI-071
   type: ss
   server: 183.240.232.214
   port: 25338
   cipher: aes-128-gcm
   password: IGzBwsbS1U
-- name: CN-RESI-073
+- name: CN-RESI-072
   type: vmess
   server: 183.240.235.164
   port: 55908
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-074
+- name: CN-RESI-073
   type: vmess
   server: 183.240.235.166
   port: 31778
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   alterId: 64
   cipher: auto
-- name: CN-RESI-075
+- name: CN-RESI-074
   type: vmess
   server: 183.249.20.153
   port: 64010
   uuid: e433833f-77e3-32d6-9613-32320f530e5e
   alterId: 0
   cipher: auto
-- name: CN-RESI-076
+- name: CN-RESI-075
   type: ss
   server: 203.156.198.89
   port: 25339
   cipher: aes-128-gcm
   password: IGzBwsbS1U
-- name: CN-RESI-077
+- name: CN-RESI-076
   type: vless
   server: 218.204.179.53
   port: 50394
@@ -544,7 +531,7 @@ proxies:
     path: TG@ZDYZ2
     headers:
       Host: cfed.tgzdyz2.top
-- name: CN-RESI-078
+- name: CN-RESI-077
   type: vmess
   server: 223.111.202.139
   port: 63088
@@ -555,7 +542,7 @@ proxies:
   network: ws
   ws-opts:
     path: /mugua
-- name: CN-RESI-079
+- name: CN-RESI-078
   type: vmess
   server: 223.111.202.139
   port: 63086
@@ -566,12 +553,12 @@ proxies:
   network: ws
   ws-opts:
     path: /mugua
-- name: CN-RESI-080
+- name: CN-RESI-079
   type: trojan
   server: 223.113.54.185
   port: 5395
   password: bDDJrvVT
-- name: CN-RESI-081
+- name: CN-RESI-080
   type: vmess
   server: 223.244.26.216
   port: 46010
@@ -581,19 +568,26 @@ proxies:
   network: ws
   ws-opts:
     path: /zh-cn
-- name: CN-RESI-082
+- name: CN-RESI-081
   type: vmess
   server: 27.42.148.3
   port: 22222
   uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
   alterId: 0
   cipher: auto
-- name: CN-RESI-083
+- name: CN-RESI-082
   type: ss
   server: 36.133.145.87
   port: 25366
   cipher: aes-128-gcm
   password: IGzBwsbS1U
+- name: CN-RESI-083
+  type: vmess
+  server: 36.133.78.37
+  port: 50013
+  uuid: e37149b8-63df-4b4e-bd17-d7fc0b3009db
+  alterId: 0
+  cipher: auto
 - name: CN-RESI-084
   type: ss
   server: 36.139.239.208
@@ -915,14 +909,14 @@ proxies:
   type: vless
   server: 219.76.13.166
   port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  uuid: f775978b-6e22-41a8-ae5e-5f9779e6745f
   tls: true
-  servername: vp10.pages.dev
+  servername: juzi8186.5112233.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /?ed=2560
     headers:
-      Host: vp10.pages.dev
+      Host: juzi8186.5112233.xyz
 - name: HK-RESI-128
   type: vless
   server: 219.76.13.167
@@ -1120,17 +1114,22 @@ proxies:
       Host: vod.ensf.top
 - name: AL-CLEAN-147
   type: vless
-  server: 130.49.189.27
-  port: 443
-  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: AL-CLEAN-148
-  type: vless
   server: 147.45.221.225
   port: 443
   uuid: 58e22afd-bf74-4736-984d-63a8ca03d7f0
+- name: AL-CLEAN-148
+  type: vless
+  server: 147.45.221.88
+  port: 443
+  uuid: 59069caf-4a9e-40af-8c1b-38a3ebc1199d
+  tls: true
+  servername: nd2.efv.me
+  fingerprint: qq
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
 - name: AL-CLEAN-149
   type: vless
   server: 157.22.240.122
@@ -1246,50 +1245,44 @@ proxies:
   servername: r1.mizulina.top
   fingerprint: edge
   flow: xtls-rprx-vision
-- name: AR-CLEAN-165
-  type: vless
-  server: 48.102.236.10
-  port: 24443
-  uuid: eb015778-a762-445f-9064-d33be0ff7242
-  flow: xtls-rprx-vision
-- name: AM-CLEAN-166
+- name: AM-CLEAN-165
   type: vless
   server: 178.160.211.182
   port: 20155
   uuid: dc28e2d3-7c69-47c6-b5b0-f76914454294
-- name: AM-CLEAN-167
+- name: AM-CLEAN-166
   type: vless
   server: 178.160.229.116
   port: 443
-  uuid: 5d0499e9-bf19-4da4-ade2-05065f920421
+  uuid: a1cc21fe-9103-4cd4-b224-114282901583
   flow: xtls-rprx-vision
-- name: AM-CLEAN-168
+- name: AM-CLEAN-167
   type: vless
   server: 178.160.229.121
   port: 443
   uuid: 14a642ce-b40e-4a35-aea9-55769af2b43a
-- name: AM-CLEAN-169
+- name: AM-CLEAN-168
   type: vless
   server: 178.160.229.241
   port: 443
   uuid: 0c56d165-7005-4655-8b9e-4f6888b50318
   flow: xtls-rprx-vision
-- name: AM-CLEAN-170
+- name: AM-CLEAN-169
   type: vless
   server: 185.234.57.215
   port: 8443
   uuid: 88f2c5cc-a287-4be9-be28-56c2729d3782
-- name: AM-CLEAN-171
+- name: AM-CLEAN-170
   type: vless
   server: 185.234.57.216
   port: 443
   uuid: b824f264-8cc3-4669-9f60-47b51ed1aa11
-- name: AM-CLEAN-172
+- name: AM-CLEAN-171
   type: trojan
   server: 188.164.158.111
   port: 443
   password: NISHIKUITAN111
-- name: AM-CLEAN-173
+- name: AM-CLEAN-172
   type: vless
   server: 188.164.158.130
   port: 2053
@@ -1300,7 +1293,7 @@ proxies:
   - h2
   - ht...
   network: grpc
-- name: AM-CLEAN-174
+- name: AM-CLEAN-173
   type: vless
   server: 188.164.158.168
   port: 8880
@@ -1310,7 +1303,7 @@ proxies:
     path: Telegram@WangCai2/?ed=2560
     headers:
       Host: kjgx.laoyoutiao.link
-- name: AM-CLEAN-175
+- name: AM-CLEAN-174
   type: vless
   server: 188.164.158.173
   port: 2053
@@ -1321,13 +1314,13 @@ proxies:
   - h2
   - http/1.1
   network: grpc
-- name: AM-CLEAN-176
+- name: AM-CLEAN-175
   type: trojan
   server: 188.164.158.195
   port: 2096
   password: slch2024
   sni: ocost-dy.wmlefl.cc
-- name: AM-CLEAN-177
+- name: AM-CLEAN-176
   type: vless
   server: 188.164.158.246
   port: 2053
@@ -1338,7 +1331,7 @@ proxies:
   - h2
   - http/1.1
   network: grpc
-- name: AM-CLEAN-178
+- name: AM-CLEAN-177
   type: vless
   server: 188.164.158.247
   port: 8880
@@ -1348,7 +1341,7 @@ proxies:
     path: /Telegram🇨🇳
     headers:
       Host: ex.sue.x10.mx
-- name: AM-CLEAN-179
+- name: AM-CLEAN-178
   type: vmess
   server: 188.164.159.102
   port: 8443
@@ -1360,19 +1353,19 @@ proxies:
   network: ws
   ws-opts:
     path: /dyajvws
-- name: AM-CLEAN-180
+- name: AM-CLEAN-179
   type: trojan
   server: 188.164.159.138
   port: 2083
   password: Aimer
   sni: ngepx.ambercc.filegear-sg.me
-- name: AM-CLEAN-181
+- name: AM-CLEAN-180
   type: trojan
   server: 188.164.159.175
   port: 8443
   password: Aimer
   sni: epcch.ambercc.filegear-sg.me
-- name: AM-CLEAN-182
+- name: AM-CLEAN-181
   type: vless
   server: 188.164.159.178
   port: 2053
@@ -1384,19 +1377,19 @@ proxies:
   - h2
   - http/1.1
   network: grpc
-- name: AM-CLEAN-183
+- name: AM-CLEAN-182
   type: trojan
   server: 188.164.159.185
   port: 8443
   password: Aimer
   sni: epml.ambercc.filegear-sg.me
-- name: AM-CLEAN-184
+- name: AM-CLEAN-183
   type: trojan
   server: 188.164.159.195
   port: 2096
   password: slch2024
   sni: ocost-dy.wmlefl.cc
-- name: AM-CLEAN-185
+- name: AM-CLEAN-184
   type: vless
   server: 188.164.159.196
   port: 2053
@@ -1407,67 +1400,67 @@ proxies:
   - h2
   - http/1.1
   network: grpc
-- name: AM-CLEAN-186
+- name: AM-CLEAN-185
   type: trojan
   server: 188.164.159.22
   port: 2096
   password: Aimer
   sni: epccf.ambercc.filegear-sg.me
-- name: AM-CLEAN-187
+- name: AM-CLEAN-186
   type: trojan
   server: 188.164.159.220
   port: 2083
   password: Aimer
   sni: epccn.ambercc.filegear-sg.me
-- name: AM-CLEAN-188
+- name: AM-CLEAN-187
   type: trojan
   server: 188.164.159.234
   port: 2083
   password: Aimer
   sni: epmk.ambercc.filegear-sg.me
-- name: AM-CLEAN-189
+- name: AM-CLEAN-188
   type: trojan
   server: 188.164.159.246
   port: 2096
   password: Aimer
   sni: epcct.ambercc.filegear-sg.me
-- name: AM-CLEAN-190
+- name: AM-CLEAN-189
   type: trojan
   server: 188.164.159.248
   port: 2053
   password: Aimer
   sni: agepy.ambercc.filegear-sg.me
-- name: AM-CLEAN-191
+- name: AM-CLEAN-190
   type: trojan
   server: 188.164.159.25
   port: 2053
   password: Aimer
   sni: ngepx.ambercc.filegear-sg.me
-- name: AM-CLEAN-192
+- name: AM-CLEAN-191
   type: trojan
   server: 188.164.159.49
   port: 2087
   password: Aimer
   sni: epccf.ambercc.filegear-sg.me
-- name: AM-CLEAN-193
+- name: AM-CLEAN-192
   type: trojan
   server: 188.164.159.69
   port: 2083
   password: Aimer
   sni: ngepx.ambercc.filegear-sg.me
-- name: AM-CLEAN-194
+- name: AM-CLEAN-193
   type: trojan
   server: 188.164.159.74
   port: 8443
   password: Aimer
   sni: epcco.ambercc.filegear-sg.me
-- name: AM-CLEAN-195
+- name: AM-CLEAN-194
   type: vless
   server: 2.56.206.183
   port: 443
   uuid: c20e053d-857a-4382-9daf-8c4a999216cd
   flow: xtls-rprx-vision
-- name: AM-CLEAN-196
+- name: AM-CLEAN-195
   type: vless
   server: 45.82.100.62
   port: 443
@@ -1479,38 +1472,25 @@ proxies:
     path: /hgffg
     headers:
       Host: ebnada.com
-- name: AM-CLEAN-197
-  type: vless
-  server: 77.91.68.117
-  port: 443
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  tls: true
-  servername: cf-1rm.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chromefp=ios
-    headers:
-      Host: cf-1rm.pages.dev
-- name: AM-CLEAN-198
+- name: AM-CLEAN-196
   type: vless
   server: 88.218.92.113
   port: 443
   uuid: 3d264d66-e9fb-4583-b75e-c031202e9600
   flow: xtls-rprx-vision
-- name: AM-CLEAN-199
+- name: AM-CLEAN-197
   type: vless
   server: 88.218.92.157
   port: 8443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   tls: true
   servername: v2n4.11676767.xyz
-  fingerprint: firefox
+  fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
     headers:
       Host: v2n4.11676767.xyz
-- name: AM-CLEAN-200
+- name: AM-CLEAN-198
   type: vless
   server: 88.218.94.10
   port: 443
@@ -1518,12 +1498,12 @@ proxies:
   tls: true
   servername: sub.sbrf-cdn342.ru
   flow: xtls-rprx-vision
-- name: AM-CLEAN-201
+- name: AM-CLEAN-199
   type: vless
   server: 88.218.94.135
   port: 2053
   uuid: 65e6ce01-105c-4c53-b93e-2a3a9b7ab631
-- name: AM-CLEAN-202
+- name: AM-CLEAN-200
   type: vless
   server: 91.195.254.34
   port: 443
@@ -1536,12 +1516,12 @@ proxies:
     path: /NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN
     headers:
       Host: netlivpn1048.shshh.workers.dev
-- name: AU-CLEAN-203
+- name: AU-CLEAN-201
   type: vless
   server: 103.65.140.216
   port: 34045
   uuid: d8dd94fd-540e-461d-b5d4-acebef02c22a
-- name: AU-CLEAN-204
+- name: AU-CLEAN-202
   type: vless
   server: 123.51.23.113
   port: 443
@@ -1554,25 +1534,25 @@ proxies:
     path: /NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN-NetliVPN
     headers:
       Host: netlivpn1048.shshh.workers.dev
-- name: AU-CLEAN-205
+- name: AU-CLEAN-203
   type: vless
   server: 38.48.124.146
   port: 443
   uuid: e4598260-fb5e-4d0a-f0c2-64259f5c38e7
   flow: xtls-rprx-vision
-- name: AU-CLEAN-206
+- name: AU-CLEAN-204
   type: vless
   server: 82.23.146.98
   port: 443
   uuid: 2d1470a0-fa48-4d3b-8378-b827b744ac00
   flow: xtls-rprx-vision
-- name: AU-CLEAN-207
+- name: AU-CLEAN-205
   type: trojan
   server: 87.121.33.206
   port: 443
   password: UX82473651
   sni: inviting-serval.otter826.click
-- name: AT-CLEAN-208
+- name: AT-CLEAN-206
   type: vless
   server: 130.49.219.126
   port: 8443
@@ -1583,18 +1563,18 @@ proxies:
   alpn:
   - h2
   - http/1.1
-- name: AT-CLEAN-209
+- name: AT-CLEAN-207
   type: vless
   server: 130.49.219.126
   port: 443
   uuid: 1bfd045c-3c64-4f27-874f-8e0b9da23fc8
   flow: xtls-rprx-vision
-- name: AT-CLEAN-210
+- name: AT-CLEAN-208
   type: vless
   server: 130.49.219.126
   port: 5443
   uuid: 859cb825-0458-4af9-8f21-4ff142dc69a9
-- name: AT-CLEAN-211
+- name: AT-CLEAN-209
   type: vless
   server: 132.243.203.221
   port: 8443
@@ -1607,13 +1587,13 @@ proxies:
     path: /uploads/events
     headers:
       Host: linek.perry.us.kg
-- name: AT-CLEAN-212
+- name: AT-CLEAN-210
   type: vless
   server: 132.243.254.58
   port: 443
   uuid: 98de0f0d-faec-43e1-ab40-a3bd6d91ceb8
   flow: xtls-rprx-vision
-- name: AT-CLEAN-213
+- name: AT-CLEAN-211
   type: vless
   server: 152.53.0.209
   port: 8443
@@ -1624,36 +1604,49 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: AT-CLEAN-214
+- name: AT-CLEAN-212
   type: vless
   server: 152.53.0.209
   port: 443
   uuid: aa28b265-baff-42e4-927e-7a8dee0ef623
   flow: xtls-rprx-vision
-- name: AT-CLEAN-215
+- name: AT-CLEAN-213
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: AT-CLEAN-216
+- name: AT-CLEAN-214
+  type: vless
+  server: 152.53.111.168
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
+  fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
+- name: AT-CLEAN-215
   type: vless
   server: 152.53.111.208
   port: 443
   uuid: 31649657-6c78-4c2c-b25b-5cd574b082b5
   flow: xtls-rprx-vision
-- name: AT-CLEAN-217
+- name: AT-CLEAN-216
   type: vless
   server: 152.53.114.186
   port: 443
   uuid: ab7d5ea9-6eca-47c3-b14b-67378fc2d7c2
   flow: xtls-rprx-vision
-- name: AT-CLEAN-218
+- name: AT-CLEAN-217
   type: vless
   server: 152.53.18.126
   port: 443
   uuid: 3130fccb-e72e-468d-b2ce-0721bb3058c8
-- name: AT-CLEAN-219
+- name: AT-CLEAN-218
   type: vless
   server: 152.53.44.156
   port: 443
@@ -1661,25 +1654,25 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: api
-- name: AT-CLEAN-220
+- name: AT-CLEAN-219
   type: vless
   server: 152.53.46.200
   port: 443
   uuid: eb071647-72a6-46be-8e89-ff3d228d52f6
   flow: xtls-rprx-vision
-- name: AT-CLEAN-221
+- name: AT-CLEAN-220
   type: vless
   server: 152.53.46.27
   port: 443
   uuid: bcc094e4-1a85-8a25-f8e1-5b08b9af841c
   flow: xtls-rprx-vision
-- name: AT-CLEAN-222
+- name: AT-CLEAN-221
   type: vless
   server: 152.53.46.3
   port: 443
   uuid: ccedb1b1-35f3-46d1-a85a-c699eef5f3e1
   flow: xtls-rprx-vision
-- name: AT-CLEAN-223
+- name: AT-CLEAN-222
   type: vless
   server: 152.53.47.153
   port: 16923
@@ -1687,36 +1680,30 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: neurex
-- name: AT-CLEAN-224
+- name: AT-CLEAN-223
   type: vless
   server: 157.173.29.12
   port: 443
   uuid: 0b9bcbc1-b289-4a64-86fa-a5b731b65384
   flow: xtls-rprx-vision
-- name: AT-CLEAN-225
-  type: vless
-  server: 157.173.29.240
-  port: 443
-  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
-  flow: xtls-rprx-vision
-- name: AT-CLEAN-226
+- name: AT-CLEAN-224
   type: vless
   server: 178.22.31.178
   port: 8443
   uuid: 10e82fcc-94ec-4d09-8855-579bb55b77e4
   flow: xtls-rprx-vision
-- name: AT-CLEAN-227
+- name: AT-CLEAN-225
   type: vless
   server: 178.22.31.68
   port: 443
   uuid: 8a22cd95-5421-49b6-819d-dfda8b3b1cfb
   flow: xtls-rprx-vision
-- name: AT-CLEAN-228
+- name: AT-CLEAN-226
   type: vless
   server: 193.106.221.252
   port: 777
   uuid: 3860cb10-39a8-4612-bbf2-7d87b650c29e
-- name: AT-CLEAN-229
+- name: AT-CLEAN-227
   type: vless
   server: 212.113.119.169
   port: 80
@@ -1726,54 +1713,55 @@ proxies:
     path: /proxystore11
     headers:
       Host: km.proxystore11.site
-- name: AT-CLEAN-230
+- name: AT-CLEAN-228
   type: vless
   server: 212.113.119.31
   port: 443
   uuid: 05ac3cee-cc13-4cde-bfbe-928974baa2e3
   flow: xtls-rprx-vision
-- name: AT-CLEAN-231
+- name: AT-CLEAN-229
   type: vless
   server: 212.113.119.67
   port: 8443
   uuid: 10e82fcc-94ec-4d09-8855-579bb55b77e4
   flow: xtls-rprx-vision
-- name: AT-CLEAN-232
+- name: AT-CLEAN-230
   type: vless
   server: 213.176.94.129
   port: 443
   uuid: 81e9e522-2efd-4709-996d-74e46f4edaf8
-- name: AT-CLEAN-233
+- name: AT-CLEAN-231
   type: vless
   server: 62.60.239.225
   port: 21207
   uuid: fa-7076832873-1750069405490582
   flow: xtls-rprx-vision
-- name: AT-CLEAN-234
+- name: AT-CLEAN-232
   type: hysteria2
   server: 62.60.239.64
   port: 8443
   password: 0eb8aa8e7d845ff385fb1f6307c8a95a
   sni: vienna.allgoodvpn.su
-- name: AT-CLEAN-235
+- name: AT-CLEAN-233
   type: vless
   server: 62.60.239.64
   port: 443
   uuid: 8be01479-c393-53a3-aa52-2793f97f54cc
   flow: xtls-rprx-vision
-- name: AT-CLEAN-236
+- name: AT-CLEAN-234
   type: vless
-  server: 62.83.11.210
+  server: 62.83.11.212
   port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
-  servername: v1n4.11676767.xyz
+  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
+  fingerprint: chrome
   network: ws
   ws-opts:
-    path: /pdf/out.html
+    path: /
     headers:
-      Host: v1n4.11676767.xyz
-- name: AT-CLEAN-237
+      Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
+- name: AT-CLEAN-235
   type: vless
   server: 62.83.17.22
   port: 8443
@@ -1786,27 +1774,27 @@ proxies:
     path: /wenku/comics
     headers:
       Host: vp4.1145678.xyz
-- name: AT-CLEAN-238
+- name: AT-CLEAN-236
   type: vless
   server: 83.141.80.170
   port: 443
   uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
   flow: xtls-rprx-vision
-- name: AT-CLEAN-239
+- name: AT-CLEAN-237
   type: vless
-  server: 83.141.82.61
+  server: 83.141.82.25
   port: 8443
   uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
   tls: true
   servername: austria3.tofreedom.ru
   fingerprint: firefox
-- name: AT-CLEAN-240
+- name: AT-CLEAN-238
   type: vless
   server: 89.35.73.250
   port: 443
   uuid: 30dc00c9-16c5-4573-b5b2-532940febfd6
   flow: xtls-rprx-vision
-- name: AT-CLEAN-241
+- name: AT-CLEAN-239
   type: vless
   server: 91.227.33.114
   port: 8880
@@ -1814,13 +1802,13 @@ proxies:
   network: ws
   ws-opts:
     path: /batman
-- name: AZ-CLEAN-242
+- name: AZ-CLEAN-240
   type: vless
   server: 109.61.16.89
   port: 30938
   uuid: 1068814a-6d43-40d9-a127-0f6b6b77ccfc
   flow: xtls-rprx-vision
-- name: AZ-CLEAN-243
+- name: AZ-CLEAN-241
   type: vless
   server: 185.83.127.82
   port: 443
@@ -1828,7 +1816,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-play-7f3a92
-- name: BH-CLEAN-244
+- name: BH-CLEAN-242
   type: vmess
   server: 62.209.27.232
   port: 443
@@ -1841,47 +1829,47 @@ proxies:
     path: /@forwardv2ray
     headers:
       Host: tabyan777.sytes.net
-- name: BY-CLEAN-245
+- name: BY-CLEAN-243
   type: vless
   server: 189.74.124.42
   port: 443
   uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
   flow: xtls-rprx-vision
-- name: BY-CLEAN-246
+- name: BY-CLEAN-244
   type: vless
   server: 46.243.183.34
   port: 443
   uuid: 497631c4-a1a4-0023-a86a-f42873473bb6
   flow: xtls-rprx-vision
-- name: BE-CLEAN-247
+- name: BE-CLEAN-245
   type: vless
   server: 141.98.233.95
   port: 1518
   uuid: 840fce73-112f-44e1-8bdf-cee760ed7a03
-- name: BE-CLEAN-248
+- name: BE-CLEAN-246
   type: vless
   server: 141.98.233.95
   port: 443
   uuid: f46fe62d-1438-4dfb-bd7e-dedb8f47a761
-- name: BE-CLEAN-249
+- name: BE-CLEAN-247
   type: vless
   server: 82.152.192.101
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-250
+- name: BE-CLEAN-248
   type: ss
   server: 82.152.192.103
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-CLEAN-251
+- name: BE-CLEAN-249
   type: vless
   server: 82.152.192.109
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-252
+- name: BE-CLEAN-250
   type: vmess
   server: 82.152.192.110
   port: 1270
@@ -1890,19 +1878,19 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-253
+- name: BE-CLEAN-251
   type: ss
   server: 82.152.192.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-CLEAN-254
+- name: BE-CLEAN-252
   type: vless
   server: 82.152.192.117
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-255
+- name: BE-CLEAN-253
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -1911,31 +1899,31 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-256
+- name: BE-CLEAN-254
   type: vless
   server: 82.152.192.152
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-257
+- name: BE-CLEAN-255
   type: ss
   server: 82.152.192.154
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-CLEAN-258
+- name: BE-CLEAN-256
   type: vless
   server: 82.152.192.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-259
+- name: BE-CLEAN-257
   type: vless
   server: 82.152.192.160
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-260
+- name: BE-CLEAN-258
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -1944,13 +1932,13 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-261
+- name: BE-CLEAN-259
   type: ss
   server: 82.152.192.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-CLEAN-262
+- name: BE-CLEAN-260
   type: vmess
   server: 82.152.192.167
   port: 11371
@@ -1959,19 +1947,19 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-263
+- name: BE-CLEAN-261
   type: vless
   server: 82.152.192.168
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-264
+- name: BE-CLEAN-262
   type: vless
   server: 82.152.192.176
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-265
+- name: BE-CLEAN-263
   type: vmess
   server: 82.152.192.177
   port: 1270
@@ -1980,7 +1968,7 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-266
+- name: BE-CLEAN-264
   type: vmess
   server: 82.152.192.183
   port: 11371
@@ -1989,37 +1977,37 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-267
+- name: BE-CLEAN-265
   type: vless
   server: 82.152.192.184
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-268
+- name: BE-CLEAN-266
   type: vless
   server: 82.152.192.192
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-269
+- name: BE-CLEAN-267
   type: ss
   server: 82.152.192.194
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-CLEAN-270
+- name: BE-CLEAN-268
   type: vless
   server: 82.152.192.20
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-271
+- name: BE-CLEAN-269
   type: vless
   server: 82.152.192.200
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-272
+- name: BE-CLEAN-270
   type: vmess
   server: 82.152.192.201
   port: 1270
@@ -2028,7 +2016,7 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-273
+- name: BE-CLEAN-271
   type: vmess
   server: 82.152.192.207
   port: 11371
@@ -2037,13 +2025,13 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-274
+- name: BE-CLEAN-272
   type: vless
   server: 82.152.192.208
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-275
+- name: BE-CLEAN-273
   type: vmess
   server: 82.152.192.209
   port: 1270
@@ -2052,13 +2040,13 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-276
+- name: BE-CLEAN-274
   type: vless
   server: 82.152.192.216
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: BE-CLEAN-277
+- name: BE-CLEAN-275
   type: vmess
   server: 82.152.192.217
   port: 1270
@@ -2067,12 +2055,27 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: BE-CLEAN-278
+- name: BE-CLEAN-276
   type: ss
   server: 82.152.192.218
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: BE-CLEAN-277
+  type: vmess
+  server: 82.152.192.223
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: BE-CLEAN-278
+  type: vless
+  server: 82.152.192.224
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: 🏠 家宽候选
   type: url-test
@@ -2098,8 +2101,8 @@ proxy-groups:
   - CA-RESI-019
   - CA-RESI-020
   - CA-RESI-021
-  - CA-RESI-022
-  - CL-RESI-023
+  - CL-RESI-022
+  - CN-RESI-023
   - CN-RESI-024
   - CN-RESI-025
   - CN-RESI-026
@@ -2250,8 +2253,8 @@ proxy-groups:
   - CA-RESI-019
   - CA-RESI-020
   - CA-RESI-021
-  - CA-RESI-022
-  - CL-RESI-023
+  - CL-RESI-022
+  - CN-RESI-023
   - CN-RESI-024
   - CN-RESI-025
   - CN-RESI-026
@@ -2393,7 +2396,7 @@ proxy-groups:
   - AR-CLEAN-162
   - AR-CLEAN-163
   - AR-CLEAN-164
-  - AR-CLEAN-165
+  - AM-CLEAN-165
   - AM-CLEAN-166
   - AM-CLEAN-167
   - AM-CLEAN-168
@@ -2429,13 +2432,13 @@ proxy-groups:
   - AM-CLEAN-198
   - AM-CLEAN-199
   - AM-CLEAN-200
-  - AM-CLEAN-201
-  - AM-CLEAN-202
+  - AU-CLEAN-201
+  - AU-CLEAN-202
   - AU-CLEAN-203
   - AU-CLEAN-204
   - AU-CLEAN-205
-  - AU-CLEAN-206
-  - AU-CLEAN-207
+  - AT-CLEAN-206
+  - AT-CLEAN-207
   - AT-CLEAN-208
   - AT-CLEAN-209
   - AT-CLEAN-210
@@ -2468,13 +2471,13 @@ proxy-groups:
   - AT-CLEAN-237
   - AT-CLEAN-238
   - AT-CLEAN-239
-  - AT-CLEAN-240
-  - AT-CLEAN-241
-  - AZ-CLEAN-242
-  - AZ-CLEAN-243
-  - BH-CLEAN-244
-  - BY-CLEAN-245
-  - BY-CLEAN-246
+  - AZ-CLEAN-240
+  - AZ-CLEAN-241
+  - BH-CLEAN-242
+  - BY-CLEAN-243
+  - BY-CLEAN-244
+  - BE-CLEAN-245
+  - BE-CLEAN-246
   - BE-CLEAN-247
   - BE-CLEAN-248
   - BE-CLEAN-249
@@ -2531,8 +2534,8 @@ proxy-groups:
   - CA-RESI-019
   - CA-RESI-020
   - CA-RESI-021
-  - CA-RESI-022
-  - CL-RESI-023
+  - CL-RESI-022
+  - CN-RESI-023
   - CN-RESI-024
   - CN-RESI-025
   - CN-RESI-026
@@ -2674,7 +2677,7 @@ proxy-groups:
   - AR-CLEAN-162
   - AR-CLEAN-163
   - AR-CLEAN-164
-  - AR-CLEAN-165
+  - AM-CLEAN-165
   - AM-CLEAN-166
   - AM-CLEAN-167
   - AM-CLEAN-168
@@ -2710,13 +2713,13 @@ proxy-groups:
   - AM-CLEAN-198
   - AM-CLEAN-199
   - AM-CLEAN-200
-  - AM-CLEAN-201
-  - AM-CLEAN-202
+  - AU-CLEAN-201
+  - AU-CLEAN-202
   - AU-CLEAN-203
   - AU-CLEAN-204
   - AU-CLEAN-205
-  - AU-CLEAN-206
-  - AU-CLEAN-207
+  - AT-CLEAN-206
+  - AT-CLEAN-207
   - AT-CLEAN-208
   - AT-CLEAN-209
   - AT-CLEAN-210
@@ -2749,13 +2752,13 @@ proxy-groups:
   - AT-CLEAN-237
   - AT-CLEAN-238
   - AT-CLEAN-239
-  - AT-CLEAN-240
-  - AT-CLEAN-241
-  - AZ-CLEAN-242
-  - AZ-CLEAN-243
-  - BH-CLEAN-244
-  - BY-CLEAN-245
-  - BY-CLEAN-246
+  - AZ-CLEAN-240
+  - AZ-CLEAN-241
+  - BH-CLEAN-242
+  - BY-CLEAN-243
+  - BY-CLEAN-244
+  - BE-CLEAN-245
+  - BE-CLEAN-246
   - BE-CLEAN-247
   - BE-CLEAN-248
   - BE-CLEAN-249
@@ -2811,6 +2814,7 @@ proxy-groups:
 - name: 🌍 AM
   type: url-test
   proxies:
+  - AM-CLEAN-165
   - AM-CLEAN-166
   - AM-CLEAN-167
   - AM-CLEAN-168
@@ -2846,8 +2850,6 @@ proxy-groups:
   - AM-CLEAN-198
   - AM-CLEAN-199
   - AM-CLEAN-200
-  - AM-CLEAN-201
-  - AM-CLEAN-202
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
@@ -2859,13 +2861,14 @@ proxy-groups:
   - AR-CLEAN-162
   - AR-CLEAN-163
   - AR-CLEAN-164
-  - AR-CLEAN-165
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
 - name: 🌍 AT
   type: url-test
   proxies:
+  - AT-CLEAN-206
+  - AT-CLEAN-207
   - AT-CLEAN-208
   - AT-CLEAN-209
   - AT-CLEAN-210
@@ -2898,27 +2901,25 @@ proxy-groups:
   - AT-CLEAN-237
   - AT-CLEAN-238
   - AT-CLEAN-239
-  - AT-CLEAN-240
-  - AT-CLEAN-241
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
 - name: 🌍 AU
   type: url-test
   proxies:
+  - AU-CLEAN-201
+  - AU-CLEAN-202
   - AU-CLEAN-203
   - AU-CLEAN-204
   - AU-CLEAN-205
-  - AU-CLEAN-206
-  - AU-CLEAN-207
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
 - name: 🌍 AZ
   type: url-test
   proxies:
-  - AZ-CLEAN-242
-  - AZ-CLEAN-243
+  - AZ-CLEAN-240
+  - AZ-CLEAN-241
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
@@ -2931,6 +2932,8 @@ proxy-groups:
   - BE-RESI-005
   - BE-RESI-006
   - BE-RESI-007
+  - BE-CLEAN-245
+  - BE-CLEAN-246
   - BE-CLEAN-247
   - BE-CLEAN-248
   - BE-CLEAN-249
@@ -2970,8 +2973,8 @@ proxy-groups:
   type: url-test
   proxies:
   - BY-RESI-001
-  - BY-CLEAN-245
-  - BY-CLEAN-246
+  - BY-CLEAN-243
+  - BY-CLEAN-244
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
@@ -2992,13 +2995,13 @@ proxy-groups:
   - CA-RESI-019
   - CA-RESI-020
   - CA-RESI-021
-  - CA-RESI-022
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
 - name: 🌍 CN
   type: url-test
   proxies:
+  - CN-RESI-023
   - CN-RESI-024
   - CN-RESI-025
   - CN-RESI-026

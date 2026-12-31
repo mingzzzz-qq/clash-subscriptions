@@ -8162,6 +8162,12 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
+- name: 🤖 AI智能体
+  type: select
+  proxies:
+  - ⚡ 自动测速
+  - 🇺🇸 美国节点
+  - DIRECT
 - name: 🌐 代理模式
   type: select
   proxies:
@@ -8169,6 +8175,20 @@ proxy-groups:
   - ⚡ 自动测速
   - DIRECT
 rules:
+- DOMAIN-SUFFIX,openai.com,🤖 AI智能体
+- DOMAIN-SUFFIX,chatgpt.com,🤖 AI智能体
+- DOMAIN-SUFFIX,anthropic.com,🤖 AI智能体
+- DOMAIN-SUFFIX,claude.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,gemini.google.com,🤖 AI智能体
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI智能体
+- DOMAIN-SUFFIX,ai.google.dev,🤖 AI智能体
+- DOMAIN-SUFFIX,x.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,grok.com,🤖 AI智能体
+- DOMAIN-SUFFIX,perplexity.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,poe.com,🤖 AI智能体
+- DOMAIN-SUFFIX,huggingface.co,🤖 AI智能体
+- DOMAIN-SUFFIX,openrouter.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,deepseek.com,🤖 AI智能体
 - GEOIP,PRIVATE,DIRECT,no-resolve
 - GEOIP,CN,DIRECT,no-resolve
 - DOMAIN-SUFFIX,cn,DIRECT

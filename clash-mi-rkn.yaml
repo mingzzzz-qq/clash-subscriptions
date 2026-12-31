@@ -3121,6 +3121,26 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
+- name: 🤖 AI智能体
+  type: select
+  proxies:
+  - ♻️ 自动测速
+  - 🚀 节点选择
+  - DIRECT
 rules:
+- DOMAIN-SUFFIX,openai.com,🤖 AI智能体
+- DOMAIN-SUFFIX,chatgpt.com,🤖 AI智能体
+- DOMAIN-SUFFIX,anthropic.com,🤖 AI智能体
+- DOMAIN-SUFFIX,claude.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,gemini.google.com,🤖 AI智能体
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI智能体
+- DOMAIN-SUFFIX,ai.google.dev,🤖 AI智能体
+- DOMAIN-SUFFIX,x.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,grok.com,🤖 AI智能体
+- DOMAIN-SUFFIX,perplexity.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,poe.com,🤖 AI智能体
+- DOMAIN-SUFFIX,huggingface.co,🤖 AI智能体
+- DOMAIN-SUFFIX,openrouter.ai,🤖 AI智能体
+- DOMAIN-SUFFIX,deepseek.com,🤖 AI智能体
 - GEOIP,CN,DIRECT
 - MATCH,🚀 节点选择
